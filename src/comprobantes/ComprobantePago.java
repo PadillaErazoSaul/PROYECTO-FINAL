@@ -7,6 +7,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
+
 /**
  * Clase abstracta que define el contrato de emisión y el cálculo común
  * de la base imponible. Las subclases (Factura, Boleta, ...) solo
